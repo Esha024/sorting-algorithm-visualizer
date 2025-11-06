@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorting Visualizer with Sound, Speed & Explanation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Sorting Algorithms Visualizer</h2>
+
+<div class="info-box">
+    <strong>Goal:</strong> Understanding sorting visually + audio
+</div>
+
+<div class="controls">
+    <button onclick="generateArray()">New Numbers</button>
+    <button onclick="showExplanation('bubble')">Bubble Sort Info</button>
+    <button onclick="bubbleSort()">Bubble Sort</button>
+    
+    <button onclick="showExplanation('selection')">Selection Sort Info</button>
+    <button onclick="selectionSort()">Selection Sort</button>
+    
+    <button onclick="showExplanation('insertion')">Insertion Sort Info</button>
+    <button onclick="insertionSort()">Insertion Sort</button>
+    
+    <button onclick="showExplanation('quick')">Quick Sort Info</button>
+    <button onclick="quickSortWrapper()">Quick Sort</button>
+    
+    <button onclick="showExplanation('merge')">Merge Sort Info</button>
+    <button onclick="mergeSortWrapper()">Merge Sort</button>
+</div>
+
+<div class="slider-box">
+    <label><b>Speed:</b></label>
+    <input type="range" id="speedControl" min="50" max="800" value="300" oninput="updateSpeed()">
+</div>
+
+<div id="bars-container"></div>
+
+<!-- Algorithm Info Popup -->
+<div id="explainBox" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="hideExplanation()">&times;</span>
+        <h3>Algorithm Explanation</h3>
+        <p id="explainText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
